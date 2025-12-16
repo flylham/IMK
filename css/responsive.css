@@ -1,0 +1,99 @@
+/* Responsive Design */
+@media (max-width: 992px) {
+    .data-item {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+    
+    .kriteria-nilai {
+        min-width: 150px;
+    }
+    
+    .btn-custom {
+        min-width: 160px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tile-stats {
+        height: auto;
+        min-height: 160px;
+    }
+    
+    .tile-stats h3 {
+        min-height: auto;
+    }
+    
+    .kelayakan-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .kelayakan-title {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    
+    .kelayakan-status-box {
+        width: 100%;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+    
+    .data-item {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .kriteria-item {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+    
+    .kriteria-status {
+        margin-bottom: 15px;
+    }
+    
+    .kriteria-nilai {
+        margin: 15px 0 0 0;
+        text-align: left;
+        min-width: auto;
+        width: 100%;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+    
+    .btn-custom {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .panel-body {
+        padding: 20px 15px;
+    }
+    
+    .kelayakan-body, .kriteria-panel {
+        padding: 20px;
+    }
+    
+    .tile-stats {
+        padding: 20px 10px;
+    }
+    
+    .kelayakan-header {
+        padding: 20px;
+    }
+    
+    .kelayakan-body, .sidebar-panel, .call-center-box {
+        padding: 20px 15px;
+    }
+    
+    .progress-section {
+        padding: 20px 15px;
+    }
+}
